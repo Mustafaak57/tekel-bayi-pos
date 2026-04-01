@@ -1,0 +1,22 @@
+﻿<svg width="640" height="220" viewBox="0 0 640 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="220" rx="36" fill="url(#paint0_linear)"/>
+  <rect x="26" y="26" width="168" height="168" rx="36" fill="white" opacity="0.9"/>
+  <rect x="38" y="38" width="144" height="144" rx="28" fill="url(#paint1_linear)"/>
+  <path d="M86 84H134C151.673 84 166 98.3269 166 116V132C166 149.673 151.673 164 134 164H86V84Z" fill="#0B1F3A"/>
+  <path d="M86 100H128C137.389 100 145 107.611 145 117V129C145 138.389 137.389 146 128 146H86V100Z" fill="#1B8E8A"/>
+  <circle cx="116" cy="112" r="10" fill="#F7F7F5"/>
+  <circle cx="116" cy="134" r="10" fill="#F7F7F5"/>
+  <text x="230" y="96" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="36" font-weight="700" fill="#0B1F3A">Tekel Bayi</text>
+  <text x="230" y="136" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="20" font-weight="500" fill="#4B5563">Stok ve Satis Yonetimi</text>
+  <text x="230" y="170" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="14" font-weight="500" fill="#6B7280">Dijital envanter ve gunluk satis paneli</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="640" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F7F5"/>
+      <stop offset="1" stop-color="#E8F0FA"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="38" y1="38" x2="182" y2="182" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B8E8A"/>
+      <stop offset="1" stop-color="#7ED6D3"/>
+    </linearGradient>
+  </defs>
+</svg>
