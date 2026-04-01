@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+
+# Node
+node_modules/
+.npm-cache/
+dist/
+build/
+.vscode/
+
+# Database
+*.db
+*.sqlite3
+
+# Temp
+.deps/
+reportlab/
+report-assets/
+extracted_*.txt
+
+# OS Files
+.DS_Store
+Thumbs.db
